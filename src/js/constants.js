@@ -7,14 +7,12 @@
 // https://dummyjson.com/products/category-list - отримати список категорій продуктів
 // https://dummyjson.com/products/category/smartphones - отримати продукти по категорії
 
-
 export const BASE_URL = 'https://dummyjson.com/';
 
 export const ENDPOINTS = {
-    allProducts: 'products',
-    allCategories: 'products/category-list'
+  allProducts: 'products',
+  allCategories: 'products/category-list',
+  productsByCategory: 'products/category',
 };
 
 export const LIMIT = 12;
-
-
