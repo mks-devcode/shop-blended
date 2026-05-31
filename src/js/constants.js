@@ -15,6 +15,6 @@ export const ENDPOINTS = {
     allCategories: 'products/category-list'
 };
 
-
+export const LIMIT = 12;
 
 
